@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Cowboy REST Demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <div class="brand">
+          <a style="text-decoration:none;" href="#/">Cowboy REST Demo</a>
+      </div>
+      <div class="row">
+        <a class="btn" target="_blank" href="https://www.erlang.org/">Erlang.org</a>
+      </div>
+    </nav>
+  </header>
+  <div class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <span class="pill">REST API • Erlang • Cowboy</span>
+        <h1>Clean REST showcase</h1>
+        <p>Minimal UI to demonstrate a practical Erlang Cowboy REST API for users.</p>
+      </div>
+      <div class="hero-card">
+        <div class="row" style="justify-content:space-between">
+          <div>
+            <div class="note">API base</div>
+            <div style="font-weight:700">/api/v1/users</div>
+          </div>
+          <div class="row">
+            <a class="btn" href="#/users">Open Users</a>
+            <a class="btn primary" href="#/users/new">Create</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <main id="app" class="grid"></main>
+    <div class="footer">Built with <span class="muted">vanilla HTML/CSS/JS</span>. Powered by <b>Cowboy</b>.</div>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="/assets/js/app.js" defer></script>
+</body>
+</html>

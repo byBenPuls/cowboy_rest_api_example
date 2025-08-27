@@ -1,0 +1,13 @@
+{application, app,
+[
+  {description, "REST API on Cowboy"},
+  {vsn, "1"},
+  {registered, []},
+  {applications, [
+      kernel,
+      stdlib,
+	  cowboy
+    ]},
+  {mod, {app, []}},
+  {env, []}
+]}.

@@ -1,0 +1,32 @@
+name: Run Tests
+
+on: pull_request
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Set up Erlang
+        uses: erlef/setup-beam@v1
+        with:
+          otp-version: '27'
+
+      - name: Install rebar3
+        run: |
+          curl -L https://github.com/erlang/rebar3/releases/download/3.22.0/rebar3 \
+               -o rebar3
+          chmod +x rebar3
+          sudo mv rebar3 /usr/local/bin/
+
+      - name: Get dependencies
+        run: rebar3 get-deps
+
+      - name: Compile project
+        run: rebar3 compile
+
+      - name: Run EUnit tests
+        run: rebar3 eunit
